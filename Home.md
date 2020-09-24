@@ -8,7 +8,7 @@ Ons doel is dat wanneer je de hele wiki hebt gelezen je weet waarom we bepaalde 
 
 In deze wiki gaan we er van uit dat je naar het project gekeken hebt en opzoek bent naar antwoorden op specifieke vragen.
 
-Daarnaast gaan we niet al te veel in op C# syntax gerelateerde zaken. Voor syntax vragen mag je ons altijd bellen of mailen.
+Daarnaast gaan we niet al te veel in op java syntax gerelateerde zaken. Voor syntax vragen mag je ons altijd bellen of mailen.
 
 ## Legenda
 
@@ -27,8 +27,8 @@ Ook binnen dit project zullen termen gebruikt worden die verschillend te interpe
 
 Soms is code makkelijker te laten zien dan te beschrijven. In deze gevallen zullen we een code blok gebruiken.
 
-``` Csharp
-var x = 1;
+``` java
+int x = 1;
 ```
 
 Let bij een code blok goed op de taal waarin de code geschreven is (vaak aan de highliting te zien). Zo is het code blok hier boven C# en hier onder een command line regel.

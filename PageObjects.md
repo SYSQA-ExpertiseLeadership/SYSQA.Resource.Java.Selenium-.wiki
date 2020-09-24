@@ -4,9 +4,9 @@ PageObjects zijn het belangrijkste deel van dit project en misschien wel het mee
 
 Iedereen heeft een eigen smaak in hoe hij/zij de PageObjecten graag opzet, dus dit is ook zeker niet de enige manier om ze te doen. 
 
-## Waarom meerdere bestanden
+## Waarom meerdere secties
 
-C# heeft het concept van [partial classes](https://www.geeksforgeeks.org/partial-classes-in-c-sharp/) wij gebruiken die functionaliteit in dit project om een hele duidelijke scheiding aan te brengen in de drie onderdelen van een PageObject.
+Deze classe heeft comment die specifieke secties aangeven. We gebruiken deze scheidslijnen om een hele duidelijke scheiding aan te brengen in de drie onderdelen van een PageObject.
 
 * Operations - Alle acties die op deze pagina uitgevoerd kunnen worden
 * Element - Alle selenium webelementen die we op deze pagina nodig hebben
@@ -14,12 +14,12 @@ C# heeft het concept van [partial classes](https://www.geeksforgeeks.org/partial
 
 ## Elements
 
-Een aantal vragen die je op deze pagina zou kunnen hebben.
+Een aantal vragen die je over elements.
 
 _Waarom zijn alle ellements private?_
 
 Wij vinden dat de code in de tests leesbaar moet zijn ook voor mensen die geen kennis van selenium hebben.
-Daarom doen we alle selenium specifieke code verstoppen in de PageObjects. Door de __IWebElement__ eigenschappen __private__ te maken voorkom je dat je stiekem toch elders in de code even iets selenium specifieks probeert te doen (even snel een .click() of even kijken of het element zichtbaar is).
+Daarom doen we alle selenium specifieke code verstoppen in de PageObjects. Door de __WebElement__ eigenschappen __private__ te maken voorkom je dat je stiekem toch elders in de code even iets selenium specifieks probeert te doen (even snel een .click() of even kijken of het element zichtbaar is).
 
 Het dwingt je om alles wat je met een PageObject wil doen als een __operation__ of een __property__ te definiëren.
 
@@ -44,7 +44,7 @@ Stel bijvoorbeeld dat je de titel van een pagina wil weten maar de ccs selector 
 Normaal zouden we op iedere plek waar we die titel nodig hebben logica moeten maken om te kijken of een knop zichtbaar is en dan de titel op de juiste plek zoeken.
 
 Nu kunnen we die logica op één plek inbouwen en andere testers die misschien nog niet zo bekend zijn met deze pagina hoeven niet na te denken waar ze de titel kunnen vinden. zij doen simpelweg
-``` csharp
+``` java
 pagina.Titel()
 ``` 
 en zijn klaar.
