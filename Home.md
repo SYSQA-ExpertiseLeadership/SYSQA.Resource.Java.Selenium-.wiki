@@ -21,7 +21,7 @@ De term ubiquitous language wordt vaak gebruikt om te benadrukken dat verschille
 
 Voor een verkoper is een klant iemand aan wie hij mogelijk zijn product kan verkopen, voor een support medewerker in het zelfde bedrijf is een klant iemand die het product al gekocht heeft.
 
-Ook binnen dit project zullen termen gebruikt worden die verschillend te interpeteren zijn. Om begrip te versoepelen worden deze termen zo veel mogelijk aangegeven met een `een eigen opmaak`. Wanneer een woord deze opmaak heeft kun je de definitie zoals gebruikt in dit project in [het woordenboek](./Woordenboek.md) vinden.
+Ook binnen dit project zullen termen gebruikt worden die verschillend te interpeteren zijn. Om begrip te versoepelen worden deze termen zo veel mogelijk aangegeven met een `een eigen opmaak`. Wanneer een woord deze opmaak heeft kun je de definitie zoals gebruikt in dit project in [het woordenboek](https://github.com/SYSQA-ExpertiseLeadership/SYSQA.Resource.Java.Selenium-/wiki/Woordenboek) vinden.
 
 ### Code bloken
 
