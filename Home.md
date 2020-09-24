@@ -1,4 +1,4 @@
-# SYSQA Resource CSharp Selenium
+# SYSQA Resource Java Selenium
 
 In deze wiki kun je meer informatie vinden over de opzet van het project en de redenaties daar achter.
 
